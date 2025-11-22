@@ -1,0 +1,192 @@
+
+[
+    {
+        "lugar": "Rio de Janeiro / RJ",
+        "estado": "RJ",
+        "oquefazer": "No Rio de Janeiro, você pode fazer passeios turísticos icônicos como o Cristo Redentor, o Pão de Açúcar e a Floresta da Tijuca, além de curtir as praias de Copacabana e Ipanema e visitar lugares culturais como o Jardim Botânico, o Museu do Amanhã e o centro histórico com o Real Gabinete Português de Literatura e a Escadaria Selarón. A vida noturna na Lapa e o tour pelo Estádio do Maracanã também são ótimas opções. ",
+        "barespub": "Os melhores bares e pubs do Rio de Janeiro variam de acordo com o estilo, mas incluem clássicos como o Boteco Belmonte e o Bar Bukowski, opções boêmias na Lapa como o Carioca da Gema, e bares mais modernos com cervejas artesanais como o BeerLab. Há também opções à beira-mar, como o Clássico Beach Club, e casas com opções gastronômicas variadas, como o Chanchada. ",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303506-Activities-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html"
+    },
+    {
+        "lugar": "São Paulo / SP",
+        "estado": "SP",
+        "oquefazer": "Explore a Avenida Paulista, visite o MASP, o Parque Ibirapuera e o Mercado Municipal. Conheça o centro histórico, o Beco do Batman e desfrute da vasta cena cultural com teatros, museus e shows.",
+        "barespub": "A vida noturna é intensa, com opções que vão de bares tradicionais na Vila Madalena a pubs sofisticados no Itaim Bibi e baladas na Rua Augusta. A cidade oferece uma infinidade de botecos, cervejarias artesanais e rooftops.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303631-Activities-Sao_Paulo_State_of_Sao_Paulo.html"
+    },
+    {
+        "lugar": "Belo Horizonte / MG",
+        "estado": "MG",
+        "oquefazer": "Visite o Conjunto Arquitetônico da Pampulha, o Mercado Central e a Praça da Liberdade. Explore o circuito cultural e aproveite a proximidade com cidades históricas como Ouro Preto e Inhotim.",
+        "barespub": "Conhecida como a 'capital dos botecos', BH oferece uma experiência incrível com seus inúmeros bares, especialmente nos bairros de Savassi e Lourdes. Experimente a cachaça local e os petiscos mineiros.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303374-Activities-Belo_Horizonte_State_of_Minas_Gerais.html"
+    },
+    {
+        "lugar": "Vitória / ES",
+        "estado": "ES",
+        "oquefazer": "Curta as praias como a Curva da Jurema e a Praia do Canto, visite o Convento da Penha em Vila Velha, explore o centro histórico e o Projeto Tamar. A cidade oferece belas vistas e passeios de barco.",
+        "barespub": "A vida noturna se concentra no Triângulo das Bermudas, na Praia do Canto, com diversos bares, restaurantes e pubs. Há também quiosques charmosos ao longo da orla.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303389-Activities-Vitoria_State_of_Espirito_Santo.html"
+    },
+    {
+        "lugar": "Curitiba / PR",
+        "estado": "PR",
+        "oquefazer": "Conheça o Jardim Botânico, a Ópera de Arame, o Parque Tanguá e o Museu Oscar Niemeyer. Utilize a Linha Turismo para passar pelos principais pontos turísticos da cidade, que é referência em urbanismo.",
+        "barespub": "A cidade tem uma cena de cervejas artesanais muito forte, com muitos brewpubs e bares especializados. O bairro Batel e o centro histórico (Largo da Ordem) são ótimos lugares para encontrar pubs e bares animados.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303441-Activities-Curitiba_State_of_Parana.html"
+    },
+    {
+        "lugar": "Florianópolis / SC",
+        "estado": "SC",
+        "oquefazer": "Explore as mais de 40 praias da 'Ilha da Magia', como Jurerê, Praia Mole e Campeche. Faça trilhas, pratique esportes aquáticos e visite a Lagoa da Conceição e o centro histórico.",
+        "barespub": "A Lagoa da Conceição e a Avenida Beira-Mar Norte são points com muitos bares e restaurantes. Jurerê Internacional é famoso por seus beach clubs sofisticados. A cidade tem opções para todos os gostos, do rústico ao chique.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303576-Activities-Florianopolis_State_of_Santa_Catarina.html"
+    },
+    {
+        "lugar": "Porto Alegre / RS",
+        "estado": "RS",
+        "oquefazer": "Passeie pela orla do Guaíba, especialmente ao pôr do sol. Visite o Mercado Público, o centro histórico, a Fundação Iberê Camargo e os parques da Redenção e Moinhos de Vento.",
+        "barespub": "A Cidade Baixa é o coração boêmio de Porto Alegre, repleta de bares, pubs e casas noturnas. A Calçada da Fama, na rua Padre Chagas, oferece opções mais sofisticadas. Não deixe de provar as cervejas locais.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303546-Activities-Porto_Alegre_State_of_Rio_Grande_do_Sul.html"
+    },
+    {
+        "lugar": "Brasília / DF",
+        "estado": "DF",
+        "oquefazer": "Explore o Eixo Monumental e as obras de Oscar Niemeyer, como a Catedral, o Congresso Nacional e o Palácio da Alvorada. Visite o Pontão do Lago Sul e o Parque da Cidade.",
+        "barespub": "A vida noturna se espalha pelas 'Asas' Sul e Norte, com destaque para as quadras 404/405 Sul e 201/202 Norte. Há uma grande variedade de bares, pubs e restaurantes para todos os estilos.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g294298-Activities-Brasilia_Federal_District.html"
+    },
+    {
+        "lugar": "Goiânia / GO",
+        "estado": "GO",
+        "oquefazer": "Aproveite os parques da cidade, como o Vaca Brava e o Flamboyant. Conheça o centro da cidade e a feira Hippie aos domingos. A cidade é conhecida por sua cena de música sertaneja.",
+        "barespub": "Goiânia tem uma cultura de 'barzinhos' muito forte, especialmente no Setor Marista e Bueno. A cidade é famosa por seus petiscos e cerveja gelada, sendo um ótimo lugar para socializar.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303335-Activities-Goiania_State_of_Goias.html"
+    },
+    {
+        "lugar": "Cuiabá / MT",
+        "estado": "MT",
+        "oquefazer": "Explore o centro histórico, a orla do Porto e o Parque Mãe Bonifácia. Cuiabá é a porta de entrada para a Chapada dos Guimarães e o Pantanal, oferecendo passeios de ecoturismo incríveis.",
+        "barespub": "A Praça Popular é o principal ponto de encontro, com diversos bares e restaurantes. A cidade oferece opções para experimentar a culinária local, como peixes do Pantanal, em um ambiente descontraído.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303339-Activities-Cuiaba_State_of_Mato_Grosso.html"
+    },
+    {
+        "lugar": "Campo Grande / MS",
+        "estado": "MS",
+        "oquefazer": "Visite o Parque das Nações Indígenas, o Bioparque Pantanal e o Mercado Municipal. A cidade é arborizada e serve como base para explorar as belezas do Pantanal e de Bonito.",
+        "barespub": "A vida noturna se concentra na Rua Euclides da Cunha e arredores, com bares sofisticados, pubs e restaurantes. A cidade tem uma cena crescente de cervejarias artesanais.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303372-Activities-Campo_Grande_State_of_Mato_Grosso_do_Sul.html"
+    },
+    {
+        "lugar": "Salvador / BA",
+        "estado": "BA",
+        "oquefazer": "Explore o Pelourinho, o Elevador Lacerda e o Farol da Barra. Curta as praias do Porto da Barra e Itapuã. Mergulhe na cultura afro-brasileira, na música e na culinária local.",
+        "barespub": "O Rio Vermelho é o bairro boêmio, com uma infinidade de bares, botecos e acarajés. O Pelourinho também oferece bares com música ao vivo, especialmente samba e axé.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303272-Activities-Salvador_State_of_Bahia.html"
+    },
+    {
+        "lugar": "Recife / PE",
+        "estado": "PE",
+        "oquefazer": "Conheça o Recife Antigo, o Instituto Ricardo Brennand e a Embaixada dos Bonecos Gigantes. Faça um passeio de catamarã pelos rios Capibaribe e Beberibe e visite a vizinha Olinda.",
+        "barespub": "O Recife Antigo é o point da vida noturna, com muitos bares, pubs e shows na Rua da Moeda. A Zona Norte também oferece excelentes opções de botecos e restaurantes.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g304560-Activities-Recife_State_of_Pernambuco.html"
+    },
+    {
+        "lugar": "Fortaleza / CE",
+        "estado": "CE",
+        "oquefazer": "Curta a Praia de Iracema e a Praia do Futuro, com suas famosas barracas. Visite o Mercado Central e o Centro Dragão do Mar de Arte e Cultura. Faça um passeio de buggy pelas dunas.",
+        "barespub": "A Praia de Iracema e o bairro Varjota concentram a maioria dos bares e pubs. As barracas da Praia do Futuro se transformam em grandes points de festa à noite, especialmente às quintas-feiras.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303293-Activities-Fortaleza_State_of_Ceara.html"
+    },
+    {
+        "lugar": "Natal / RN",
+        "estado": "RN",
+        "oquefazer": "Explore as dunas de Genipabu, relaxe nas praias de Ponta Negra e mergulhe nos parrachos de Maracajaú. Visite o Maior Cajueiro do Mundo e a Fortaleza dos Reis Magos.",
+        "barespub": "Ponta Negra é o centro da vida noturna, com muitos bares, pubs e restaurantes com vista para o Morro do Careca. A região oferece música ao vivo e opções para todos os gostos.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303518-Activities-Natal_State_of_Rio_Grande_do_Norte.html"
+    },
+    {
+        "lugar": "Maceió / AL",
+        "estado": "AL",
+        "oquefazer": "Desfrute das praias urbanas de Pajuçara, Ponta Verde e Jatiúca, com suas águas cristalinas. Faça o passeio de jangada até as piscinas naturais e explore as praias do litoral norte e sul.",
+        "barespub": "A orla de Ponta Verde e Jatiúca é repleta de bares, quiosques e pubs. O bairro de Stella Maris também oferece opções mais sofisticadas e baladas.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303214-Activities-Maceio_State_of_Alagoas.html"
+    },
+    {
+        "lugar": "João Pessoa / PB",
+        "estado": "PB",
+        "oquefazer": "Assista ao pôr do sol na Praia do Jacaré ao som do Bolero de Ravel. Curta as praias de Tambaú e Cabo Branco. Visite o Farol do Cabo Branco, o ponto mais oriental das Américas.",
+        "barespub": "A orla de Tambaú e Manaíra concentra a maior parte dos bares e restaurantes. O centro histórico também possui bares charmosos com música ao vivo.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303422-Activities-Joao_Pessoa_State_of_Paraiba.html"
+    },
+    {
+        "lugar": "São Luís / MA",
+        "estado": "MA",
+        "oquefazer": "Passeie pelo centro histórico, um Patrimônio Mundial da UNESCO com seus casarões de azulejos portugueses. A cidade é a porta de entrada para os Lençóis Maranhenses.",
+        "barespub": "O centro histórico, especialmente na Rua da Estrela e na Lagoa da Jansen, são os principais pontos de encontro, com bares que tocam o reggae local e outros ritmos.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303458-Activities-Sao_Luis_State_of_Maranhao.html"
+    },
+    {
+        "lugar": "Aracaju / SE",
+        "estado": "SE",
+        "oquefazer": "Curta a Orla de Atalaia, considerada uma das mais bonitas do Brasil. Visite o Oceanário, os mercados centrais e faça um passeio de catamarã até a Crôa do Goré e a Ilha dos Namorados.",
+        "barespub": "A Passarela do Caranguejo, na Orla de Atalaia, é o lugar ideal para encontrar dezenas de bares e restaurantes especializados em frutos do mar e, claro, caranguejo.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303282-Activities-Aracaju_State_of_Sergipe.html"
+    },
+    {
+        "lugar": "Teresina / PI",
+        "estado": "PI",
+        "oquefazer": "Conheça o Encontro dos Rios Parnaíba e Poti, o Parque Ambiental da Floresta Fóssil e o Complexo Turístico da Ponte Estaiada. Explore o artesanato local no Polo Cerâmico.",
+        "barespub": "A vida noturna se concentra na Avenida Nossa Senhora de Fátima, com muitos bares, pubs e restaurantes. A cidade é conhecida por seu clima quente, pedindo uma cerveja gelada.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303531-Activities-Teresina_State_of_Piaui.html"
+    },
+    {
+        "lugar": "Manaus / AM",
+        "estado": "AM",
+        "oquefazer": "Visite o Teatro Amazonas, o Encontro das Águas dos rios Negro e Solimões e o Mercado Adolpho Lisboa. Manaus é o ponto de partida para explorar a Floresta Amazônica em passeios de barco e hotéis de selva.",
+        "barespub": "O centro histórico, próximo ao Teatro Amazonas, e o bairro de Vieiralves oferecem boas opções de bares e pubs. Experimente drinks com frutas exóticas da região.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303235-Activities-Manaus_Amazon_River_State_of_Amazonas.html"
+    },
+    {
+        "lugar": "Belém / PA",
+        "estado": "PA",
+        "oquefazer": "Explore o mercado Ver-o-Peso, a Estação das Docas e o Forte do Presépio. Faça um passeio de barco pelos rios e ilhas da região e experimente a culinária paraense, rica em sabores exóticos.",
+        "barespub": "A Estação das Docas é um complexo com vários bares e restaurantes à beira-rio. O bairro de Umarizal também concentra opções sofisticadas e bares da moda.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303404-Activities-Belem_State_of_Para.html"
+    },
+    {
+        "lugar": "Porto Velho / RO",
+        "estado": "RO",
+        "oquefazer": "Conheça o complexo da Estrada de Ferro Madeira-Mamoré, as Três Caixas d'Água e a orla do Rio Madeira. A cidade tem uma rica história ligada ao ciclo da borracha.",
+        "barespub": "A vida noturna se concentra na Avenida Carlos Gomes e na região do Cai N'água, na orla, com bares que oferecem música ao vivo e petiscos regionais.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303243-Activities-Porto_Velho_State_of_Rondonia.html"
+    },
+    {
+        "lugar": "Macapá / AP",
+        "estado": "AP",
+        "oquefazer": "Visite a Fortaleza de São José de Macapá, o Marco Zero do Equador (onde você pode estar nos dois hemisférios ao mesmo tempo) e a orla da cidade.",
+        "barespub": "A orla da cidade é o principal ponto de encontro, com diversos quiosques e bares que ficam movimentados no final da tarde e à noite.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g311311-Activities-Macapa_State_of_Amapa.html"
+    },
+    {
+        "lugar": "Boa Vista / RR",
+        "estado": "RR",
+        "oquefazer": "Conheça o Parque Anauá, a Orla Taumanan e o centro cívico, com sua arquitetura planejada em formato de leque. A cidade é a porta de entrada para o Monte Roraima.",
+        "barespub": "A Orla Taumanan, às margens do Rio Branco, é o principal point noturno, com bares, restaurantes e música ao vivo em um ambiente agradável.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g303245-Activities-Boa_Vista_State_of_Roraima.html"
+    },
+    {
+        "lugar": "Rio Branco / AC",
+        "estado": "AC",
+        "oquefazer": "Visite o Palácio Rio Branco, o Mercado Velho e o Parque da Maternidade. Conheça a história de Chico Mendes e a cultura dos povos da floresta.",
+        "barespub": "A Gameleira, no centro histórico, é uma área revitalizada com bares e restaurantes à beira do Rio Acre, sendo um local popular para o happy hour.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g780003-Activities-Rio_Branco_State_of_Acre.html"
+    },
+    {
+        "lugar": "Palmas / TO",
+        "estado": "TO",
+        "oquefazer": "Aproveite as praias de água doce do Lago de Palmas, como a Praia da Graciosa e a Praia do Prata. Visite a Praça dos Girassóis, uma das maiores do mundo. A cidade é base para o Jalapão.",
+        "barespub": "As praias fluviais, como a Graciosa, possuem uma estrutura de bares e restaurantes que ficam movimentados, especialmente nos fins de semana. A cidade também tem avenidas com várias opções de bares.",
+        "link": "https://www.tripadvisor.com.br/Attractions-g737111-Activities-Palmas_State_of_Tocantins.html"
+    }
+]   
